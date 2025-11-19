@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # OCR API Project
 
 A FastAPI-based OCR (Optical Character Recognition) system that processes images and PDFs using Google Gemini AI with MongoDB storage.
@@ -352,3 +353,6 @@ MONGODB_DB_NAME=ocr_database
 ## License
 
 MIT License
+=======
+# intelligent-document-processing
+>>>>>>> 498987b5c6c6e60a45bfb36c14cb06f8b511ca6a
